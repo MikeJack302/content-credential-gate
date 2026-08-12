@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "content-credential-gate"
+version = "0.1.0"
+description = "A lab release gate for C2PA/c2patool validation reports"
+readme = "README_EN.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "MikeJack302"}]
+keywords = ["c2pa", "content-credentials", "research", "provenance", "ai"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.scripts]
+credential-gate = "content_credential_gate.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/content_credential_gate"]

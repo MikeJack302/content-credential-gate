@@ -1,0 +1,23 @@
+{
+  "require_valid_state": true,
+  "require_no_validation_failures": true,
+  "require_signature_validation": true,
+  "require_timestamp_validation": true,
+  "require_trusted_signer": true,
+  "require_hard_binding": true,
+  "require_initial_action": true,
+  "allowed_initial_actions": ["c2pa.created", "c2pa.opened"],
+  "require_ai_disclosure": true,
+  "allowed_ai_source_types": [
+    "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+    "http://cv.iptc.org/newscodes/digitalsourcetype/compositedWithTrainedAlgorithmicMedia"
+  ],
+  "allowed_formats": ["image/png", "image/tiff"],
+  "allowed_signature_algorithms": ["Ed25519"],
+  "allowed_issuers": ["Example University Research CA"],
+  "allowed_claim_generators": ["lab-figure-pipeline/"],
+  "required_assertions": ["org.example.lab.experiment-id"],
+  "forbid_redactions": true,
+  "max_ingredients": 8,
+  "require_known_ingredient_provenance": true
+}

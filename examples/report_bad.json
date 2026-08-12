@@ -1,0 +1,27 @@
+{
+  "active_manifest": "urn:lab:figure-001",
+  "manifests": {
+    "urn:lab:figure-001": {
+      "claim_generator": "unknown-exporter/0.1",
+      "title": "figure-3.png",
+      "format": "image/png",
+      "ingredients": [],
+      "redactions": ["c2pa.actions"],
+      "assertions": [
+        {
+          "label": "c2pa.actions.v2",
+          "data": {"actions": [{"action": "c2pa.edited"}]}
+        }
+      ],
+      "signature_info": {"alg": "Ed25519", "issuer": "Unknown CA"}
+    }
+  },
+  "validation_results": {
+    "activeManifest": {
+      "success": [],
+      "informational": [],
+      "failure": [{"code": "claim.hardBindings.missing"}]
+    }
+  },
+  "validation_state": "Invalid"
+}

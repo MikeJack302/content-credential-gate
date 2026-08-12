@@ -1,0 +1,65 @@
+{
+  "active_manifest": "urn:lab:figure-001",
+  "manifests": {
+    "urn:lab:figure-001": {
+      "claim_generator": "lab-figure-pipeline/1.2 c2pa-rs/0.72",
+      "title": "figure-3.png",
+      "format": "image/png",
+      "ingredients": [
+        {
+          "title": "microscopy-source.tif",
+          "format": "image/tiff",
+          "relationship": "parentOf",
+          "active_manifest": "urn:lab:source-001"
+        }
+      ],
+      "assertions": [
+        {
+          "label": "c2pa.actions.v2",
+          "data": {
+            "actions": [
+              {
+                "action": "c2pa.created",
+                "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+                "softwareAgent": "Lab Figure Pipeline 1.2"
+              },
+              {
+                "action": "c2pa.edited",
+                "softwareAgent": "Image Editor"
+              }
+            ]
+          }
+        },
+        {
+          "label": "org.example.lab.experiment-id",
+          "data": {"experiment": "EXP-2026-041"}
+        }
+      ],
+      "signature_info": {
+        "alg": "Ed25519",
+        "issuer": "Example University Research CA",
+        "common_name": "Imaging Core",
+        "time": "2026-08-13T06:00:00Z"
+      }
+    }
+  },
+  "validation_results": {
+    "activeManifest": {
+      "success": [
+        {"code": "claimSignature.validated"},
+        {"code": "signingCredential.trusted"},
+        {"code": "timeStamp.validated"},
+        {"code": "assertion.dataHash.match"}
+      ],
+      "informational": [],
+      "failure": []
+    },
+    "ingredientDeltas": [
+      {
+        "ingredientAssertionURI": "self#ingredient-1",
+        "validationDeltas": {"success": [], "informational": [], "failure": []}
+      }
+    ]
+  },
+  "validation_state": "Valid"
+}
